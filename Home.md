@@ -1,0 +1,2 @@
+Welcome to the quran wiki!
+to install composer install or composer update cp .env.example .env php artisan key:generate change in file .env DB_DATABASE and DB_USERNAMEand php artisan migrate and php artisan db:seedand go to App\Providers\AppServiceProvider.php and then cancel comments on any view and use APP_URL/login email:admin@app.com password:12345678
